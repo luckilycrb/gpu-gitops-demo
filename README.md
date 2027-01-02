@@ -2,7 +2,7 @@
 
 CI/CD 与 GitOps 实操项目：把一个 FastAPI 模拟 GPU 监控服务，从代码提交一路自动送进 3 节点 K3s 集群运行。
 
-> 状态：进行中。Day 1 已完成（仓库建立、首次提交与推送），其余按计划逐日推进，做完一项勾一项。
+> 状态：进行中。Day 1–3 已完成（仓库建立、首次提交与推送），其余按计划逐日推进，做完一项勾一项。
 
 ## 目标链路
 
@@ -32,8 +32,8 @@ flowchart LR
 ### Week 12：GitHub Actions + Docker
 
 - [x] Day 1：理解 CI/CD，建立 Git 仓库并首次推送
-- [ ] Day 2：FastAPI 模拟 GPU 接口 + pytest 测试
-- [ ] Day 3：第一个 GitHub Actions workflow
+- [x] Day 2：FastAPI 模拟 GPU 接口 + pytest 测试
+- [x] Day 3：第一个 GitHub Actions workflow
 - [ ] Day 4：自动测试 workflow（故意改错看变红）
 - [ ] Day 5：Dockerfile，本地构建镜像
 - [ ] Day 6：镜像推送 GHCR
